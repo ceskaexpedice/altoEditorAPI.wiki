@@ -1,4 +1,4 @@
 * [AltoEditor](.)
-* [Ke stažení](Releases)
+* [Ke stažení](https://github.com/ceskaexpedice/altoEditorAPI/releases)
 * [Instalace](Instalace)
-* [Konfigurace systému](Konfigurace)
+* [Konfigurace](Konfigurace)
