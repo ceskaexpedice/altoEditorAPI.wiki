@@ -14,7 +14,8 @@
 
 Před instalací aplikace je nutné instalovat následující komponenty:
 
-  * [Java](http://www.java.com) Oracle JDK **17** nejnovější verzi
+  * [Java](http://www.java.com) Oracle JDK **17** nejnovější verze
+  * [Python](https://www.python.org) Python **3** nejnovější verze
   * Databáze [PostgreSQL](#postgresql) **14** nebo novější 
 
 a vytvořit systémového uživatele pod kterým aplikace poběží.
