@@ -31,9 +31,9 @@ Možné stažaní ze stránek [PostgreSQL](https://www.postgresql.org/download/)
 1. Stáhonut a nainstalovat python3
 2. Nainstalovat balíček pip3
 3. Nainstalovat pip3 balíčky:
-   * PILLOW (pomocí příkazu pip3 install pillow)
+   * PILLOW (pomocí příkazu `pip3 install pillow`)
    * REQUESTS (pomocí příkazu `pip3 install requests`)
-   * REQUESTS_TOOLBELT
+   * REQUESTS_TOOLBELT (pomocí příkazu `pip3 install requests_toolbelt`)
 
 ## AltoEditor ##
 
