@@ -27,10 +27,12 @@ Možné stažaní ze stránek [PostgreSQL](https://www.postgresql.org/download/)
 
 ## AltoEditor ##
 
-1. Vytvořit složku, ze které altoEditor poběží (doporučeno: **altoEditorApp** ve složce /opt/)
+1. Vytvořit složku, ze které altoEditor poběží (doporučeno: **altoEditorApp** ve složce /opt/).
 2. Pod složkou, vytvořenou v bodě bodě 1., vytvořit 2 adresáře:
  * lib (zde se bude necházet spustitelný jar soubor)
  * log (umístění logu aplikace)
-3. Do složky **lib** umístit vydanou verzi v podobě `.jar`
-4. Vytvořit service pro hlídání běhu aplikace (doporučený bod, není nutný) - aplikace se souští pomocá příkazu `java -jar /opt/altoEditorApp/lib/altoEditor.jar`
-5. Přistoupit ke konfiguraci aplikace
+3. Do složky **lib** umístit vydanou verzi v podobě `.jar`.
+4. Vytvořit service pro hlídání běhu aplikace (doporučený bod, není nutný) - aplikace se souští pomocá příkazu `java -jar /opt/altoEditorApp/lib/altoEditor.jar`.
+5. Vytvořit domovský adresář aplikace `.altoEditor` v pod složkou $USER_HOME.
+6. V domovském adresáři aplikace vytvořit soubor `application.conf` s [minimálním obsahem](https://github.com/ceskaexpedice/altoEditorAPI/blob/master/src/main/resources/cz/inovatika/altoEditor/server/application.conf).
+5. Přistoupit ke konfiguraci aplikace.
