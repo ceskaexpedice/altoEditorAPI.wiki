@@ -26,12 +26,21 @@ Možné stažaní ze stránek [PostgreSQL](https://www.postgresql.org/download/)
 1. Vytvořit databázi **`altodb`**
 2. Vytvořit uživatele **altoEditor** s přístupem k databázi **`altodb`**
 
+## Python ##
+
+1. Stáhonut a nainstalovat python3
+2. Nainstalovat balíček pip3
+3. Nainstalovat pip3 balíčky:
+   * PILLOW (pomocí příkazu pip3 install pillow)
+   * REQUESTS (pomocí příkazu `pip3 install requests`)
+   * REQUESTS_TOOLBELT
+
 ## AltoEditor ##
 
 1. Vytvořit složku, ze které altoEditor poběží (doporučeno: **altoEditorApp** ve složce /opt/).
 2. Pod složkou, vytvořenou v bodě bodě 1., vytvořit 2 adresáře:
- * lib (zde se bude necházet spustitelný jar soubor)
- * log (umístění logu aplikace)
+   * lib (zde se bude necházet spustitelný jar soubor)
+   * log (umístění logu aplikace)
 3. Do složky **lib** umístit vydanou verzi v podobě `.jar`.
 4. Vytvořit service pro hlídání běhu aplikace (doporučený bod, není nutný) - aplikace se souští pomocá příkazu `java -jar /opt/altoEditorApp/lib/altoEditor.jar`.
 5. Vytvořit domovský adresář aplikace `.altoEditor` v pod složkou $USER_HOME.
