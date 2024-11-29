@@ -1,6 +1,6 @@
 ## Obecné ##
 Konfigurace aplikace se dá rozdělit na 3 bloky.
-* Aplikace
+* Aplikace(#aplikace)
 * Instance napojených Krameriů
 * Konfigurace nástoje PERO(#konfigurace-pera)
 
