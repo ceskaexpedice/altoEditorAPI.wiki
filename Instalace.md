@@ -2,7 +2,7 @@
 * [Požadavky na server](#po%C5%BEadavky-na-server)
 * [Instalace](#instalace)
  * [PostgreSQL](#postgresql)
- * [AltoEditor](#lo)
+ * [AltoEditor](#altoeditor)
 
 # Požadavky na server #
 
