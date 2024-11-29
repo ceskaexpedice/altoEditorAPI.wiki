@@ -1,0 +1,36 @@
+# Obsah #
+* [Požadavky na server](#po%C5%BEadavky-na-server)
+* [Instalace](#instalace)
+ * [PostgreSQL](#postgresql)
+ * [AltoEditor](#lo)
+
+# Požadavky na server #
+
+  * OS *NIX 64 bit
+  * RAM doporučeno 8 GB
+  * Disk min. OS + aplikace + RDBMS data
+
+# Instalace #
+
+Před instalací aplikace je nutné instalovat následující komponenty:
+
+  * [Java](http://www.java.com) Oracle JDK **17** nejnovější verzi
+  * Databáze [PostgreSQL](#postgresql) **14** nebo novější 
+
+a vytvořit systémového uživatele pod kterým aplikace poběží.
+
+## PostgreSQL ##
+
+Možné stažaní ze stránek [PostgreSQL](https://www.postgresql.org/download/).
+1. Vytvořit databázi **`altodb`**
+2. Vytvořit uživatele **altoEditor** s přístupem k databázi **`altodb`**
+
+## AltoEditor ##
+
+1. Vytvořit složku, ze které altoEditor poběží (doporučeno: **altoEditorApp** ve složce /opt/)
+2. Pod složkou, vytvořenou v bodě bodě 1., vytvořit 2 adresáře:
+ * lib (zde se bude necházet spustitelný jar soubor)
+ * log (umístění logu aplikace)
+3. Do složky **lib** umístit vydanou verzi v podobě `.jar`
+4. Vytvořit service pro hlídání běhu aplikace (doporučený bod, není nutný) - aplikace se souští pomocá příkazu `java -jar /opt/altoEditorApp/lib/altoEditor.jar`
+5. Přistoupit ke konfiguraci aplikace
