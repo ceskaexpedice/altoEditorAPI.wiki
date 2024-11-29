@@ -12,10 +12,16 @@ Ukázka maximální možné konfigurace dostupní [zde](https://github.com/ceska
 ### Property application.version ###
 * Udává verzi aplikace
 * Není nutné doplňovat, definuje sama aplikace na základě verze
+```properties
+application.version=1.3
+```
 
 ### Property application.port ###
 * Definuje port, na kterém aplikace poběží
 * Není nutné definovat, defaultní hodnota je `8080`
+```properties
+
+```
 
 ### Property application.jdbc.driver ###
 * Definuje driver databáze, na které běží aplikace
