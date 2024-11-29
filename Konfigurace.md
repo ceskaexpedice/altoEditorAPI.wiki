@@ -4,8 +4,9 @@ Konfigurace aplikace se dá rozdělit na 3 bloky.
 * Instance napojených Krameriů
 * Konfigurace nástoje PERO
 
-Ukázka minimální konfigurace je dostupná [zde](https://github.com/ceskaexpedice/altoEditorAPI/blob/master/src/main/resources/cz/inovatika/altoEditor/server/application.conf)
-Ukázka maximální možné konfigurace dostupní [zde](https://github.com/ceskaexpedice/altoEditorAPI/blob/master/src/main/resources/cz/inovatika/altoEditor/server/application-maximal.conf)
+## Ukázky konfigurace ##
+* Ukázka minimální konfigurace je dostupná [zde](https://github.com/ceskaexpedice/altoEditorAPI/blob/master/src/main/resources/cz/inovatika/altoEditor/server/application.conf)
+* Ukázka maximální možné konfigurace dostupní [zde](https://github.com/ceskaexpedice/altoEditorAPI/blob/master/src/main/resources/cz/inovatika/altoEditor/server/application-maximal.conf)
 
 ## Aplikace ##
 
