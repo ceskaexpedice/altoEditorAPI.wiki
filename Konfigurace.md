@@ -203,6 +203,7 @@ processor.pero.exec="python3"
 
 ### Property processor.pero.arg ###
 * Definuje cestu k soubouru pero-ocr.py, který zajišťuje komunikaci s systémem PERO VUT a slouží ke generování ALTO a OCR
+* Soubor ke stažení je dostupný [zde](https://github.com/ceskaexpedice/altoEditorAPI/blob/master/src/main/resources/cz/inovatika/altoEditor/pero/pero-ocr.py)
 * **NENÍ DEFAULTNÍ HODNOTA**
 ```properties
 processor.pero.arg="/opt/python/Pero/pero-ocr.py"
