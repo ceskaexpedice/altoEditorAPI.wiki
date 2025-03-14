@@ -26,6 +26,7 @@ a vytvořit systémového uživatele pod kterým aplikace poběží.
 Možné stažaní ze stránek [PostgreSQL](https://www.postgresql.org/download/).
 1. Vytvořit databázi **`altodb`**
 2. Vytvořit uživatele **altoEditor** s přístupem k databázi **`altodb`**
+3. Spustit následující skript pod uživatelem **altoEditor** [src/main/resources/cz/inovatika/altoEditor/db/dbInit.sql](https://github.com/ceskaexpedice/altoEditorAPI/blob/6142478765f943bb22b3ca820015ebfa3c64fd27/src/main/resources/cz/inovatika/altoEditor/db/dbInit.sql)
 
 ## Python ##
 
