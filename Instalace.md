@@ -48,3 +48,4 @@ Možné stažaní ze stránek [PostgreSQL](https://www.postgresql.org/download/)
 5. Vytvořit domovský adresář aplikace `.altoEditor` v pod složkou $USER_HOME.
 6. V domovském adresáři aplikace vytvořit soubor `application.conf` s [minimálním obsahem](https://github.com/ceskaexpedice/altoEditorAPI/blob/master/src/main/resources/cz/inovatika/altoEditor/server/application.conf).
 5. Přistoupit ke konfiguraci aplikace.
+6. Nainstalovat a nakonfigutovat [AltoEditorClient](https://github.com/ceskaexpedice/altoEditorClient) 
